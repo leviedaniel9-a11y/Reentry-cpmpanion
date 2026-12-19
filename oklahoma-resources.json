@@ -1,0 +1,206 @@
+{
+  "checked": "Dec 18, 2026",
+  "version": 2,
+  "resources": [
+    {
+      "name": "Oklahoma 211 — help finding anything",
+      "city": "Statewide",
+      "category": "Benefits & help",
+      "phone": "211",
+      "address": "",
+      "note": "Free, 24/7. Shelter, food, bills, treatment. Text ZIP to 898-211.",
+      "lat": 0,
+      "lon": 0
+    },
+    {
+      "name": "988 Suicide & Crisis Lifeline",
+      "city": "Statewide",
+      "category": "Treatment",
+      "phone": "988",
+      "address": "",
+      "note": "Call or text 988 any time. Mental health and substance-use crisis.",
+      "lat": 0,
+      "lon": 0
+    },
+    {
+      "name": "OKDHS — SNAP food benefits",
+      "city": "Statewide",
+      "category": "Benefits & help",
+      "phone": "4055225050",
+      "address": "",
+      "note": "Apply at okdhslive.org. SNAP line 1-866-411-1877.",
+      "lat": 0,
+      "lon": 0
+    },
+    {
+      "name": "SoonerCare (Medicaid) helpline",
+      "city": "Statewide",
+      "category": "Benefits & help",
+      "phone": "18009877767",
+      "address": "",
+      "note": "Apply at mysoonercare.org. Weekdays 8–5.",
+      "lat": 0,
+      "lon": 0
+    },
+    {
+      "name": "Legal Aid Services of Oklahoma",
+      "city": "Statewide",
+      "category": "Legal",
+      "phone": "18885345243",
+      "address": "",
+      "note": "Free legal help: expungement, housing, family, benefits.",
+      "lat": 0,
+      "lon": 0
+    },
+    {
+      "name": "Oklahoma DOC — main line",
+      "city": "Statewide",
+      "category": "Benefits & help",
+      "phone": "4054252500",
+      "address": "3400 N. Martin Luther King Ave., Oklahoma City",
+      "note": "Probation and parole / reentry questions.",
+      "lat": 35.4973,
+      "lon": -97.4833
+    },
+    {
+      "name": "SAMHSA treatment referrals",
+      "city": "Statewide",
+      "category": "Treatment",
+      "phone": "18006624357",
+      "address": "",
+      "note": "Free, confidential, 24/7 treatment referrals.",
+      "lat": 0,
+      "lon": 0
+    },
+    {
+      "name": "City Rescue Mission",
+      "city": "Oklahoma City",
+      "category": "Shelter",
+      "phone": "4052322709",
+      "address": "800 W. California Ave., Oklahoma City, OK 73106",
+      "note": "Emergency shelter: single men, single women, families.",
+      "lat": 35.4619,
+      "lon": -97.5253
+    },
+    {
+      "name": "Homeless Alliance Day Shelter",
+      "city": "Oklahoma City",
+      "category": "Shelter",
+      "phone": "4054158410",
+      "address": "1729 NW 3rd St., Oklahoma City, OK 73106",
+      "note": "Day shelter: meals, showers, laundry, case management. Call for hours.",
+      "lat": 35.4726,
+      "lon": -97.5366
+    },
+    {
+      "name": "Regional Food Bank of Oklahoma",
+      "city": "Oklahoma City",
+      "category": "Food",
+      "phone": "4059721111",
+      "address": "",
+      "note": "Call to find a food pantry near you.",
+      "lat": 35.4676,
+      "lon": -97.5164
+    },
+    {
+      "name": "Center for Employment Opportunities (CEO)",
+      "city": "Oklahoma City",
+      "category": "Work",
+      "phone": "4055888200",
+      "address": "501 N. Walker Ave. Ste. 160, Oklahoma City, OK 73102",
+      "note": "Jobs and coaching for people just home from incarceration.",
+      "lat": 35.469,
+      "lon": -97.5218
+    },
+    {
+      "name": "TEEM — Education and Employment Ministry",
+      "city": "Oklahoma City",
+      "category": "Work",
+      "phone": "4052355671",
+      "address": "1501 N. Classen Blvd., Oklahoma City, OK 73106",
+      "note": "Job training, placement, case management after incarceration.",
+      "lat": 35.4798,
+      "lon": -97.5312
+    },
+    {
+      "name": "Oklahoma Works American Job Center",
+      "city": "Oklahoma City",
+      "category": "Work",
+      "phone": "4054268850",
+      "address": "5005 N. Lincoln Blvd., Oklahoma City, OK 73105",
+      "note": "Job search, résumé help, training. Serving OKC metro counties.",
+      "lat": 35.5096,
+      "lon": -97.5033
+    },
+    {
+      "name": "Exodus House OKC",
+      "city": "Oklahoma City",
+      "category": "Shelter",
+      "phone": "4055253522",
+      "address": "",
+      "note": "Six-month transitional housing after incarceration. Call to confirm.",
+      "lat": 35.4676,
+      "lon": -97.5164
+    },
+    {
+      "name": "Tulsa Day Center",
+      "city": "Tulsa",
+      "category": "Shelter",
+      "phone": "9185835588",
+      "address": "415 W. Archer St., Tulsa, OK 74103",
+      "note": "Day shelter, showers, clinic, case managers. Night shelter 55+.",
+      "lat": 36.16,
+      "lon": -95.995
+    },
+    {
+      "name": "Food Bank of Eastern Oklahoma",
+      "city": "Tulsa",
+      "category": "Food",
+      "phone": "9185852800",
+      "address": "",
+      "note": "Call to find a food pantry near you.",
+      "lat": 36.154,
+      "lon": -95.9928
+    },
+    {
+      "name": "Center for Employment Opportunities (CEO)",
+      "city": "Tulsa",
+      "category": "Work",
+      "phone": "9188946561",
+      "address": "803 S. Peoria Ave., Tulsa, OK 74120",
+      "note": "Jobs and coaching for people just home from incarceration. Call to confirm address.",
+      "lat": 36.142,
+      "lon": -95.977
+    },
+    {
+      "name": "Oklahoma Works American Job Center",
+      "city": "Tulsa",
+      "category": "Work",
+      "phone": "9187961200",
+      "address": "3666 N. Peoria Ave., Tulsa",
+      "note": "Job search, résumé help, training. Call to confirm address.",
+      "lat": 36.142,
+      "lon": -95.977
+    },
+    {
+      "name": "Exodus House Tulsa",
+      "city": "Tulsa",
+      "category": "Shelter",
+      "phone": "9183820905",
+      "address": "",
+      "note": "Six-month residential reentry housing, families welcome.",
+      "lat": 36.154,
+      "lon": -95.9928
+    },
+    {
+      "name": "Tulsa Reentry One-Step (CSC)",
+      "city": "Tulsa",
+      "category": "Work",
+      "phone": "",
+      "address": "",
+      "note": "Reentry help for men and women returning to Tulsa. Ask 211 for current contact.",
+      "lat": 36.154,
+      "lon": -95.9928
+    }
+  ]
+}
